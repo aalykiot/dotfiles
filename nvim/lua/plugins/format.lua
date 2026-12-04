@@ -23,11 +23,11 @@ return {
             formatters = {
                 csharpier = {
                     -- only run when a csharpier config is found
-                    cwd = require('conform.util').root_file({
-                        '.csharpierrc',
-                        '.csharpierrc.json',
-                        '.csharpierrc.yaml',
-                    }),
+                    -- cwd = require('conform.util').root_file({
+                    --     '.csharpierrc',
+                    --     '.csharpierrc.json',
+                    --     '.csharpierrc.yaml',
+                    -- }),
                     command = vim.fn.expand('$MASON/bin') .. '/' .. 'csharpier',
                     args = {
                         'format',
