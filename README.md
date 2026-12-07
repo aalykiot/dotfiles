@@ -29,3 +29,4 @@ $ cd dotfiles/ && ./fedora-setup.sh
 - [Visual Studio Code](https://code.visualstudio.com/) - The open source AI code editor.
 - [LazyGit](https://github.com/jesseduffield/lazygit) - Simple terminal UI for git commands.
 - [Tmux](https://github.com/tmux/tmux/wiki) - A terminal multiplexer.
+- [Rex](https://www.superlogical.com/rex) - The magical, modern terminal.

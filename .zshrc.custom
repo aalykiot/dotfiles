@@ -2,6 +2,7 @@
 alias tmux-session="$HOME/.config/tmux/tmux-session.sh"
 alias tmux-git-clone="$HOME/.config/tmux/tmux-git-clone.sh"
 alias session="$HOME/.config/tmux/tmux-session.sh"
+alias rex-session="$HOME/.config/rex/rex-session.sh"
 
 # Bat theme.
 export BAT_THEME="base16"
